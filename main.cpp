@@ -19,9 +19,9 @@ int main()
     std::cout << "       SENSOR INFORMATION" << '\n';
     std::cout << "--------------------------------" << '\n';
     std::cout << "Sensor ID   : " << sensorId << '\n';
-    std::cout << "Sensor Name : " << sensorName << '\n';
-    std::cout << "Temperature : " << temperature << "°C" << '\n';
-    std::cout << "Status      : " << std::boolalpha << isActive << '\n';
+    std::cout << "Sensor name : " << sensorName << '\n';
+    std::cout << temperature << "°C" << '\n';
+    std::cout << "Active      : " << std::boolalpha << isActive << '\n';
     std::cout << "--------------------------------" << '\n';
     return 0;
 }
